@@ -9,7 +9,7 @@
 # Contact     : jacob@jacobrakai.org (delisting / false-positive reports)
 # Inclusion   : three tiers, all requiring attack activity within the
 #               last 45 days (entries age out automatically):
-#               - credential (160 IPs): connected to a decoy service and
+#               - credential (159 IPs): connected to a decoy service and
 #                 submitted login credentials repeatedly (50+ attempts).
 #               - scanner (80 IPs): submitted no credentials but probed
 #                 at abusive volume — 1000+ connection events in-window
@@ -23,8 +23,8 @@
 #               scanners (Censys, Rapid7 Sonar, Shadowserver, Shodan,
 #               BinaryEdge) are filtered out before publication — from
 #               ALL tiers.
-# Entries     : 257 (160 credential, 80 scanner, 17 loader)
-# Updated     : 2026-12-15T10:00:01Z (refreshed hourly)
+# Entries     : 256 (159 credential, 80 scanner, 17 loader)
+# Updated     : 2026-12-15T11:00:02Z (refreshed hourly)
 # License     : CC0 1.0 Universal (public domain) — use freely
 # Warranty    : none; provided as-is. Entries may involve dynamic or
 #               reassigned IPs and age out after 45 days of inactivity.
@@ -239,7 +239,6 @@
 185.250.37.110
 186.96.158.180
 189.165.77.80
-189.204.230.91
 191.217.250.87
 192.3.116.169
 192.3.159.187
