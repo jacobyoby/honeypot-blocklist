@@ -9,13 +9,13 @@
 # Contact     : jacob@jacobrakai.org (delisting / false-positive reports)
 # Inclusion   : three tiers, all requiring attack activity within the
 #               last 45 days (entries age out automatically):
-#               - credential (152 IPs): connected to a decoy service and
+#               - credential (151 IPs): connected to a decoy service and
 #                 submitted login credentials repeatedly (50+ attempts).
 #               - scanner (83 IPs): submitted no credentials but probed
 #                 at abusive volume — 1000+ connection events in-window
 #                 (~33+/day sustained; the measured casual-scanner tail
 #                 tops out well under half that threshold).
-#               - loader (17 IPs): fetched a file into a honeypot session
+#               - loader (16 IPs): fetched a file into a honeypot session
 #                 (wget/curl dropper) or uploaded one over SFTP/SCP. No
 #                 volume floor: one captured payload is the evidence.
 # Note        : 30-day window yielded under 100 IPs; widened to 45 days for this run
@@ -23,8 +23,8 @@
 #               scanners (Censys, Rapid7 Sonar, Shadowserver, Shodan,
 #               BinaryEdge) are filtered out before publication — from
 #               ALL tiers.
-# Entries     : 252 (152 credential, 83 scanner, 17 loader)
-# Updated     : 2026-12-16T04:00:02Z (refreshed hourly)
+# Entries     : 250 (151 credential, 83 scanner, 16 loader)
+# Updated     : 2026-12-16T05:00:02Z (refreshed hourly)
 # License     : CC0 1.0 Universal (public domain) — use freely
 # Warranty    : none; provided as-is. Entries may involve dynamic or
 #               reassigned IPs and age out after 45 days of inactivity.
@@ -106,7 +106,6 @@
 77.237.243.25
 77.239.124.172
 77.239.124.252
-78.135.111.65
 79.52.62.239
 80.94.95.118
 81.181.106.69
@@ -134,6 +133,7 @@
 101.32.240.31
 102.88.137.80
 102.88.137.213
+102.135.110.39
 103.38.219.22
 103.51.116.158
 103.85.20.177
@@ -176,7 +176,6 @@
 120.26.240.78
 121.142.87.218
 121.229.9.110
-121.242.232.147
 124.220.11.236
 124.226.219.166
 126.209.52.228
@@ -235,7 +234,6 @@
 185.93.89.135
 185.250.37.110
 186.96.158.180
-189.165.77.80
 191.217.250.87
 192.3.116.169
 192.3.159.187
