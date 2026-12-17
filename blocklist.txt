@@ -15,7 +15,7 @@
 #                 at abusive volume — 1000+ connection events in-window
 #                 (~33+/day sustained; the measured casual-scanner tail
 #                 tops out well under half that threshold).
-#               - loader (16 IPs): fetched a file into a honeypot session
+#               - loader (17 IPs): fetched a file into a honeypot session
 #                 (wget/curl dropper) or uploaded one over SFTP/SCP. No
 #                 volume floor: one captured payload is the evidence.
 # Note        : 30-day window yielded under 100 IPs; widened to 45 days for this run
@@ -23,8 +23,8 @@
 #               scanners (Censys, Rapid7 Sonar, Shadowserver, Shodan,
 #               BinaryEdge) are filtered out before publication — from
 #               ALL tiers.
-# Entries     : 241 (142 credential, 83 scanner, 16 loader)
-# Updated     : 2026-12-17T16:00:01Z (refreshed hourly)
+# Entries     : 242 (142 credential, 83 scanner, 17 loader)
+# Updated     : 2026-12-17T17:00:02Z (refreshed hourly)
 # License     : CC0 1.0 Universal (public domain) — use freely
 # Warranty    : none; provided as-is. Entries may involve dynamic or
 #               reassigned IPs and age out after 45 days of inactivity.
@@ -189,6 +189,7 @@
 143.198.131.118
 144.31.126.69
 144.31.152.10
+146.190.65.228
 147.50.231.36
 147.50.231.99
 150.241.115.69
