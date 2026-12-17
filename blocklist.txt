@@ -11,7 +11,7 @@
 #               last 45 days (entries age out automatically):
 #               - credential (143 IPs): connected to a decoy service and
 #                 submitted login credentials repeatedly (50+ attempts).
-#               - scanner (83 IPs): submitted no credentials but probed
+#               - scanner (81 IPs): submitted no credentials but probed
 #                 at abusive volume — 1000+ connection events in-window
 #                 (~33+/day sustained; the measured casual-scanner tail
 #                 tops out well under half that threshold).
@@ -23,8 +23,8 @@
 #               scanners (Censys, Rapid7 Sonar, Shadowserver, Shodan,
 #               BinaryEdge) are filtered out before publication — from
 #               ALL tiers.
-# Entries     : 242 (143 credential, 83 scanner, 16 loader)
-# Updated     : 2026-12-17T02:00:02Z (refreshed hourly)
+# Entries     : 240 (143 credential, 81 scanner, 16 loader)
+# Updated     : 2026-12-17T03:00:01Z (refreshed hourly)
 # License     : CC0 1.0 Universal (public domain) — use freely
 # Warranty    : none; provided as-is. Entries may involve dynamic or
 #               reassigned IPs and age out after 45 days of inactivity.
@@ -138,7 +138,6 @@
 103.85.20.177
 103.91.64.38
 103.91.246.101
-103.95.207.248
 103.110.87.57
 103.113.160.247
 103.116.136.33
@@ -197,7 +196,6 @@
 163.7.1.218
 164.68.102.175
 165.154.147.69
-165.245.171.15
 166.62.41.190
 167.86.71.233
 167.86.76.136
